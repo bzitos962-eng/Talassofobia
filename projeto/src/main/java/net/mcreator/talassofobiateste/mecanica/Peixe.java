@@ -71,14 +71,33 @@ public class Peixe extends AbstractSchoolingFish {
 			}
 		}
 
+		/** /talassofobia cardume: poe um cardume bem na frente de quem chamou e avisa no chat; devolve quantos peixes */
+		static int agora(ServerPlayer j) {
+			ServerLevel m = j.serverLevel();
+			int n = 0;
+			for (int longe : new int[]{10, 8, 12, 6, 4, 3})
+				for (int desce = 0; desce <= 12 && n == 0; desce += 2) {          // quem esta fora da agua olha por cima dela
+					var p = j.getEyePosition().add(j.getLookAngle().scale(longe)).subtract(0, desce, 0);
+					if (m.getFluidState(BlockPos.containing(p)).is(FluidTags.WATER))
+						n = soltar(j, m, p.x, p.y, p.z, 16);
+				}
+			j.sendSystemMessage(net.minecraft.network.chat.Component.translatable("comando.talassofobia.cardume" + (n == 0 ? ".nada" : ""), n));
+			return n;
+		}
+
 		private static void cardume(ServerPlayer j, ServerLevel m) {
 			RandomSource r = j.getRandom();
 			double a = r.nextDouble() * Math.PI * 2, longe = 18 + r.nextInt(22), x = j.getX() + Math.cos(a) * longe, z = j.getZ() + Math.sin(a) * longe;
 			double y = Math.min(j.getY() + r.nextInt(25) - 14, SaltoDoLeviata.SUPERFICIE - 3 - r.nextInt(12));
 			y = Math.max(y, Eventos.fundoDoMar(m, x, z) + 3);
+			soltar(j, m, x, y, z, 4 + r.nextInt(5));
+		}
+
+		private static int soltar(ServerPlayer j, ServerLevel m, double x, double y, double z, int quantos) {
+			RandomSource r = j.getRandom();
 			SpawnGroupData grupo = null;
-			int cor = r.nextInt(3);
-			for (int i = 4 + r.nextInt(5); i > 0; i--) {
+			int cor = r.nextInt(3), postos = 0;
+			for (int i = quantos; i > 0; i--) {
 				BlockPos p = BlockPos.containing(x + r.nextGaussian() * 2, y + r.nextGaussian(), z + r.nextGaussian() * 2);
 				if (!m.isLoaded(p) || !m.getFluidState(p).is(FluidTags.WATER) || !m.getBlockState(p).getCollisionShape(m, p).isEmpty())
 					continue;
@@ -86,8 +105,10 @@ public class Peixe extends AbstractSchoolingFish {
 				b.moveTo(p.getX() + 0.5, p.getY() + 0.3, p.getZ() + 0.5, r.nextFloat() * 360, 0);
 				b.entityData.set(COR, cor);
 				grupo = b.finalizeSpawn(m, m.getCurrentDifficultyAt(p), MobSpawnType.EVENT, grupo);
-				m.addFreshEntity(b);
+				if (m.addFreshEntity(b))
+					postos++;
 			}
+			return postos;
 		}
 	}
 

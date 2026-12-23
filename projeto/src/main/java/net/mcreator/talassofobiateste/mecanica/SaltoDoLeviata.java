@@ -184,7 +184,7 @@ public class SaltoDoLeviata {
 				})).then(Commands.literal("final").executes(c -> Final.comecar(c.getSource().getPlayerOrException()) ? 1 : 0)).then(Commands.literal("apagao").executes(c -> {
 					Apagao.comecar(c.getSource().getPlayerOrException());
 					return 1;
-				})).then(Commands.literal("transmissao").executes(c -> Transmissao.repetir(c.getSource().getPlayerOrException())))
+				})).then(Commands.literal("cardume").executes(c -> Peixe.Cardumes.agora(c.getSource().getPlayerOrException()))).then(Commands.literal("transmissao").executes(c -> Transmissao.repetir(c.getSource().getPlayerOrException())))
 				.then(Commands.literal("rosto").then(Commands.argument("lugar", StringArgumentType.word()).executes(c -> Rosto.aparecer(c.getSource().getPlayerOrException(), StringArgumentType.getString(c, "lugar")) ? 1 : 0)))
 				.then(Commands.literal("evento").executes(c -> Eventos.sortearAgora(c.getSource().getPlayerOrException()) ? 1 : 0)
 				.then(Commands.argument("nome", StringArgumentType.word()).executes(c -> Eventos.fazer(c.getSource().getPlayerOrException(), StringArgumentType.getString(c, "nome")) ? 1 : 0))));

@@ -63,7 +63,13 @@ public class Gigante {
 			"lula", new Medida(334, 190, 17, 99, 45, 1000 / 524.0, 1), "agua_viva", new Medida(53, 482, -24, 133, 60, 1000 / 535.0, 1), "tubarao", new Medida(58, 216, -9, 96, 28, 1000 / 274.0, 3.4),
 			"enguia", new Medida(37, 211, -1, 36, 16, 1000 / 248.0, 3.8), "pescador", new Medida(65, 82, -4, 93, 40, 300 / 97.0, 4.1), "caranguejo", new Medida(83, 105, 8, 98, 125, 3.2, 3.6));
 	/** a agua esconde os gigantes mais devagar que o resto: sao sombras ao longe */
-	public static final float NEBLINA = 3.6F;
+	private static final float NEBLINA = 3.6F, NEBLINA_MASCARA = 4F;
+
+	/** com a mascara de mergulho os gigantes aparecem de bem mais longe */
+	static float neblina(net.minecraft.world.entity.player.Player j) {
+		return j != null && j.getItemBySlot(net.minecraft.world.entity.EquipmentSlot.HEAD).is(Mergulho.MASCARA) ? NEBLINA_MASCARA : NEBLINA;
+	}
+
 	/** luz minima no corpo dos gigantes, de 0 a 15: aumentar deixa mais facil ver e fotografar */
 	public static final int LUZ = 11;
 
@@ -191,14 +197,16 @@ public class Gigante {
 		private static float antes0, antes1;
 		private static Matrix4f visao;
 		private static boolean agora;
+		/** a camera de fotos esta so medindo o corpo, sem desenhar na tela */
+		static boolean medindo;
 
 		/** a camera refaz o desenho para saber que bicho esta na foto: sem isto o corpo do gigante seria pulado, como nas passadas comuns do jogo */
 		static void medir(Runnable desenho) {
-			agora = true;
+			agora = medindo = true;
 			try {
 				desenho.run();
 			} finally {
-				agora = false;
+				agora = medindo = false;
 			}
 		}
 
@@ -226,7 +234,7 @@ public class Gigante {
 		}
 
 		/** o jogo corta tudo que passa de 4x a distancia de renderizacao; isto leva o corte para 8000 blocos, so para ele e para a espuma */
-		private static void verLonge(boolean liga) {
+		static void verLonge(boolean liga) {
 			if (!liga) {
 				if (visao != null)
 					RenderSystem.setProjectionMatrix(visao, VertexSorting.DISTANCE_TO_ORIGIN);
@@ -310,7 +318,7 @@ public class Gigante {
 			soltar(event.getMultiBufferSource());
 			antes0 = RenderSystem.getShaderFogStart();
 			antes1 = RenderSystem.getShaderFogEnd();
-			RenderSystem.setShaderFogEnd(antes1 * NEBLINA);
+			RenderSystem.setShaderFogEnd(antes1 * neblina(Minecraft.getInstance().player));
 			verLonge(true);
 		}
 

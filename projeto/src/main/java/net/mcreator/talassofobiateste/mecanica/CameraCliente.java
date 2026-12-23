@@ -319,7 +319,7 @@ public class CameraCliente {
 			int x = g % GRADE, y = g / GRADE;
 			float z = fundo[g];
 			Vector3f q = vira.transform(new Vector3f(((x + 0.5F) / GRADE * 2 - 1) * z / lente, (1 - (y + 0.5F) / GRADE * 2) * z / lente, -z));
-			float f = Mth.clamp((q.length() - neblina0) / (neblina1 * (Gigante.tem(v.bicho) ? Gigante.NEBLINA : 1) - neblina0), 0, 1);
+			float f = Mth.clamp((q.length() - neblina0) / (neblina1 * (Gigante.tem(v.bicho) ? Gigante.neblina(Minecraft.getInstance().player) : 1) - neblina0), 0, 1);
 			if (f * f * (3 - 2 * f) > 0.93F)                                   // a agua ja escondeu este ponto
 				continue;
 			claros.add(q);

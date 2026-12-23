@@ -14,6 +14,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.Entity;
@@ -93,6 +94,17 @@ public class Aparelhos {
 		return melhor;
 	}
 
+	/** para onde virar, contando de onde o jogador esta olhando */
+	private static Component direcao(ServerPlayer j, Vec3 reta) {
+		double altura = Math.toDegrees(Math.asin(reta.normalize().y));
+		if (Math.abs(altura) > 65)
+			return t(altura < 0 ? "embaixo" : "em_cima");
+		float giro = Mth.wrapDegrees((float) Math.toDegrees(Math.atan2(-reta.x, reta.z)) - j.getYRot());
+		Component lado = t(Math.abs(giro) < 30 ? "frente" : Math.abs(giro) > 135 ? "atras" : giro > 0 ? "direita" : "esquerda");
+		double sobe = altura + j.getXRot();                                     // xRot positivo = olhando para baixo
+		return Math.abs(sobe) < 15 ? lado : t(sobe < 0 ? "mais_abaixo" : "mais_acima", lado);
+	}
+
 	/** aparelho que se segura ligado por um tempo */
 	private abstract static class Ligado extends Item {
 		private final int tempo;
@@ -158,7 +170,14 @@ public class Aparelhos {
 			Entity b = procurar(j, "", true);
 			if (b == null) {
 				tela(p, "", 0);
-				j.displayClientMessage(t("radar_nada"), true);
+				Entity fora = procurar(j, "", false);
+				if (fora == null)
+					j.displayClientMessage(t("radar_nada"), true);
+				else {                                                           // tem bicho, mas fora da mira: diz para onde virar
+					Vec3 reta = ate(j, fora);
+					j.playNotifySound(SoundEvents.NOTE_BLOCK_BIT.value(), SoundSource.PLAYERS, 0.6F, 1.4F);
+					j.sendSystemMessage(t("radar_sinal", direcao(j, reta), Math.round(reta.length())).copy().withStyle(ChatFormatting.YELLOW));
+				}
 				return;
 			}
 			String n = Capitao.nome(b);

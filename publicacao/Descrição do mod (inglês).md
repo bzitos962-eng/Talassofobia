@@ -44,7 +44,7 @@ There are **two endings**. The other one is for you to find.
 | Colossal squid | 1000 blocks |
 | Eel of the ruins | 1000 blocks |
 | Giant jellyfish | 1000 blocks |
-| Anglerfish | 450 blocks, only appears in deep water |
+| Anglerfish | 450 blocks, with a lure that glows in the dark |
 | Giant crab | from the sea floor almost to the surface |
 
 And there is one more thing that sometimes stares at you.
@@ -75,9 +75,9 @@ And there is one more thing that sometimes stares at you.
 | Item | Use |
 |---|---|
 | Diving camera | Takes photos of the monsters |
-| Diving radar | Aim and hold right-click for 3 seconds |
+| Diving radar | Aim and hold right-click for 3 seconds. If the monster is somewhere else, it tells you which way to turn |
 | Hydrophone | Near the Leviathan, hold right-click for 5 seconds to record its sound |
-| Diving mask | Lets you see farther underwater |
+| Diving mask | Brightens the water and shows the sea floor |
 | Oxygen tanks | 10 minutes of air, refilled automatically at the base |
 | Harpoon gun and spear | Only for catching small fish. The giants feel nothing |
 
@@ -92,7 +92,7 @@ To use the commands, create the world with commands allowed.
 
 ## Recommendations
 
-- **Shader:** I recommend **BSL Shaders**. It is optional, not included in the mod, and needs Iris with Sodium. It makes the deep sea much darker; if you cannot see the monsters, turn the shader off or raise the brightness.
+- **Shader:** I recommend **BSL Shaders**. It is optional, not included in the mod, and needs Iris with Sodium. It makes the deep sea much darker; to see the monsters from farther away, open the shader options, go to **Water** and set **Water Fog Density** to 0.25.
 - **Sound:** play with headphones. The captain speaks Portuguese, with captions in English and Portuguese.
 - **With friends:** the mod was made and tested for playing alone, but you can invite friends. When creating the world, use **Players** to choose how many people will play (1 to 6): the bedroom chest comes with a set of gear and 32 steaks for each one. Everyone needs the mod.
 
@@ -114,6 +114,7 @@ They need a world with commands allowed. **Some of them reveal parts of the stor
 | `/talassofobia evento enguia` | The eel of the ruins passes by |
 | `/talassofobia evento agua_viva` | The giant jellyfish passes by |
 | `/talassofobia evento pescador` | The anglerfish passes by |
+| `/talassofobia cardume` | A school of fish appears in front of you (in the water) |
 | `/talassofobia evento caranguejo` | The giant crab passes by |
 | `/talassofobia evento salto` | The Leviathan leaps out of the water |
 | `/talassofobia evento rosto` | The face appears |

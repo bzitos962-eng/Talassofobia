@@ -98,8 +98,6 @@ public class Eventos {
 	private static boolean pode(ServerPlayer j, Evento e) {
 		if (e.nome.equals("salto"))                                          // o pulo so vale para quem esta perto da superficie
 			return j.getEyeY() > SaltoDoLeviata.SUPERFICIE - 6;
-		if (e.nome.equals("pescador"))                                       // bicho do escuro: so para quem ja desceu bastante
-			return j.getEyeY() < SaltoDoLeviata.SUPERFICIE - 90;
 		return true;
 	}
 
@@ -196,6 +194,8 @@ public class Eventos {
 		double alto = (d.cima() - d.baixo()) * d.blocos(), base;
 		if (anda)
 			base = chao - 6;
+		else if (e.nome.equals("pescador"))                                    // vive nas profundezas: encostado no fundo, com a ponta da vara ainda debaixo da agua
+			base = Math.min(chao + 2, topo - 8 - alto);
 		else if (alto > topo - chao - 30)                                       // so o tubarao: mais alto que o mar, a barbatana corta a superficie
 			base = topo + 24 - alto;
 		else                                                                    // abaixo do jogador, sem entrar no chao nem sair da agua

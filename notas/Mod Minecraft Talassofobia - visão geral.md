@@ -142,7 +142,7 @@ Conversa por voz de 2026-12-21. Ideia de um mod **pequeno** de terror psicológi
 - **Passam mais devagar (F):** a passagem dura de 1 minuto e meio a 3 minutos.
 - **Cidade afundada (F), sempre no mesmo lugar:** centro em **x 20, z 190**, no fundo do mar. Catedral, 18 casas e naufrágio. **Farol (F)** em **x 20, z 112**: sobe do fundo até acima da água e a luz é vista da base. Nascem também em mundos antigos (`Cidade.java`, `gerar_cidade.py`).
 - **Carlos** está morto na cripta da catedral; o que atrai o Leviatã é o ovo de ouro (seção acima).
-- **Máscara e tanques (F):** `Mergulho.java`. Os tanques dão 10 minutos de ar e enchem na base; a máscara deixa ver 40% mais longe. Ficam no baú do quarto.
+- **Máscara e tanques (F):** `Mergulho.java`. Os tanques dão 10 minutos de ar e enchem na base; a máscara deixa ver 40% mais longe e, desde 2026-12-22, os monstros de umas 2 vezes mais longe que sem ela (`Gigante.neblina`). **Achar os monstros (F, 2026-12-22):** se o bicho está fora da mira, o radar diz a direção e a distância (até 550 blocos), mas só vale como prova apontando para ele. Ficam no baú do quarto.
 - **Armário do barco (F):** os nomes dos bichos ficam como **"???"** até a primeira prova; só "Mergulhador 017" aparece desde o começo.
 - **Rochas (F):** descem 24 blocos dentro do chão, para não flutuar em ladeira. Só vale em partes do mapa ainda não visitadas.
 - **Pitfall:** o Minecraft só desenha um bicho se o pedaço do mapa onde a entidade está já foi desenhado. A entidade dos gigantes fica 45 blocos abaixo do jogador, então eles sumiam para quem olhava reto. `Gigante.Desenho.esquecidos` desenha assim mesmo.
@@ -380,7 +380,7 @@ Cada uma tem `nome.bbmodel`, `nome.png` e `gerar_nome.py` na pasta `modelo`.
 
 ## Eventos ligados no jogo (F, 2026-12-21): feitos e testados
 - `Eventos.java`: um evento a cada **5 a 10 minutos**, com menos chance de repetir; a conta fica salva no mundo. Testar: `/talassofobia evento` ou `/talassofobia evento tubarao`.
-- **No sorteio:** salto do Leviatã, rosto gigante, Leviatã passando, lula gigante, tubarão, lula, enguia, água-viva e, só para quem desceu uns 90 blocos, peixe-pescador. Eles passam por baixo do jogador.
+- **No sorteio:** salto do Leviatã, rosto gigante, Leviatã passando, lula gigante, tubarão, lula, enguia, água-viva e peixe-pescador (F, 2026-12-22: ele aparece em qualquer fundura; antes precisava descer 90 blocos). Eles passam por baixo do jogador.
 - **(F) Quando começa um evento, o bicho do anterior some:** ele mergulha e desaparece em uns 5 segundos. **Menos o Leviatã e a lula gigante**, que não atacam: só passam e vão embora.
 - **(F) Aviso do salto:** o Leviatã sempre aparece **atrás** do jogador. Som forte vindo de lá e água fervendo → o personagem diz **"Tem algo atrás de mim..."** → a câmera vira sozinha → ele pula. Se a pessoa olhar para o outro lado, ele avisa de novo e pula após uns 16 s.
 - **(F) Dublagem do usuário:** `sons/fala_atras_de_mim.ogg` já é a voz dele.
@@ -447,6 +447,21 @@ Cada uma tem `nome.bbmodel`, `nome.png` e `gerar_nome.py` na pasta `modelo`.
 
 ## GitHub (2026-12-22)
 
-- Repositório **público** (escolha do usuário): https://github.com/bzitos962-eng/Talassofobia (ainda vazio).
-- Cópia limpa pronta para enviar em `C:\Users\PC\Talassofobia-github` (914 arquivos, 465 MB: mod, projeto, modelos, vozes, imagens, publicação, notas e README).
-- Falta: instalar o Git no PC, entrar na conta e enviar.
+- Repositório **público** (escolha do usuário): https://github.com/bzitos962-eng/Talassofobia
+- Enviado e conferido: 914 arquivos (mod, projeto, modelos, vozes, imagens, publicação, notas e README).
+- Cópia local ligada ao GitHub: `C:\Users\PC\Talassofobia-github`. Para atualizar: copiar para lá o que mudou, `git add -A`, `git commit` e `git push`.
+- O Git está instalado e com a conta autorizada. A primeira entrada só funcionou pelo Terminal do app (o shell do Claude não abre a janela de login).
+
+## Enxergar na água com o BSL (2026-12-22)
+
+- O BSL usa névoa própria na água: a 150 blocos sobra só 1% da imagem, e a máscara do mod não muda isso. Com a opção **Water Fog Density = 0.25** (Shader Pack Settings, Water) sobram uns 30%.
+- Já posto no jogo de teste (`run/shaderpacks/BSLOriginal_v8.3.zip.txt`). O mar tem uns 310 blocos de fundura: de cima, o fundo quase não aparece mesmo assim.
+- Distant Horizons 3.4.1 posto no jogo de teste a pedido do usuário.
+- Usuário quer ver o fundo ao mergulhar (F): cópia local `run/shaderpacks/BSL agua limpa.zip`, com `waterFogRange` 4 vezes maior em `waterColor.glsl`. Só para uso no PC do usuário; o BSL não é nosso, não distribuir.
+- **Máscara clareia a água (F, 2026-12-22):** com ela na cabeça e dentro da água, `MarEscuro.clarear` liga uma visão noturna só na tela da pessoa, sem ícone, e `alcance` leva a vista até uns 390 blocos. Sem a máscara o mar continua escuro. Motivo do escuro: a luz do sol não chega ao fundo.
+- Versão em uso da cópia: `BSL agua limpa 2.zip` (também tira os 35% de azul fixos do BSL em `composite.glsl` e escurece a névoa com `WATER_F` 0.80). O usuário quer enxergar **bastante, não tudo**.
+- **Decisão do usuário (2026-12-22):** voltar ao **BSL normal** (com Water Fog Density 0.25) e deixar a visão noturna só na máscara, sem símbolo na tela nem no inventário. As cópias `BSL agua limpa` ficam sem uso.
+- **Distant Horizons mais fundo (F):** `enableCaveCulling = false` em `run/config/DistantHorizons.toml`. Ligado, ele trata o fundo do mar (altura ~10, sem luz) como caverna e não desenha.
+- **Luz da isca do peixe-pescador (F, 2026-12-22):** `LuzDaIsca.java`: a bola brilha forte em azul e solta **320 raios como os do farol, para todos os lados, parados** (F: sem girar), de 110 a 280 blocos. Prévia: `modelo/raios_isca.py`. Desenhada em `AFTER_LEVEL`, depois do shader: antes disso o BSL pinta a neblina da água por cima. **Cuidado com o Iris:** ele troca o `MultiBufferSource` das entidades por um `BufferSourceWrapper`, então `instanceof BufferSource` dá falso; por isso as 4 primeiras versões não desenhavam luz nenhuma com o shader. O registro do jogo escreve "luz da isca acesa" quando ela é desenhada. Não clareia os blocos. `FORCA` ajusta. **Visto no jogo pelo usuário em 2026-12-22: deu certo.**
+- **Peixe-pescador nas profundezas (F, 2026-12-22):** a dica do capitão no chat avisa que ele fica no fundo e não aparece na parte de cima. Ele agora passa encostado no fundo do mar (antes a ponta da vara saía da água). O sorteio continua valendo em qualquer fundura do jogador.
+- **Comando novo:** `/talassofobia cardume` põe 16 peixes a uns 10 blocos, na frente de quem chamou (só na água), e avisa no chat. Os cardumes também aparecem sozinhos.

@@ -44,7 +44,7 @@ O mod tem **dois finais**. O outro você descobre sozinho.
 | Lula colossal | 1000 blocos |
 | Enguia das ruínas | 1000 blocos |
 | Água-viva gigante | 1000 blocos |
-| Peixe-pescador | 450 blocos, só aparece no fundo |
+| Peixe-pescador | 450 blocos, com uma isca que brilha no escuro |
 | Caranguejo gigante | do fundo do mar até quase a superfície |
 
 E tem mais uma coisa que às vezes fica olhando para você.
@@ -75,9 +75,9 @@ E tem mais uma coisa que às vezes fica olhando para você.
 | Item | Para que serve |
 |---|---|
 | Câmera de mergulho | Fotografa os monstros |
-| Radar de mergulho | Aponte e segure o botão direito por 3 segundos |
+| Radar de mergulho | Aponte e segure o botão direito por 3 segundos. Se o monstro estiver em outra direção, ele diz para onde virar |
 | Hidrofone | Perto do Leviatã, segure o botão direito por 5 segundos para gravar o som |
-| Máscara de mergulho | Enxerga mais longe embaixo da água |
+| Máscara de mergulho | Clareia a água e mostra até o fundo do mar |
 | Tanques de oxigênio | 10 minutos de ar, enchem sozinhos na base |
 | Arma de arpão e lança | Só para pescar peixes pequenos. Os gigantes não sentem nada |
 
@@ -92,7 +92,7 @@ Para usar os comandos, crie o mundo com os comandos ligados.
 
 ## Recomendações
 
-- **Shader:** recomendo o **BSL Shaders**. É opcional, vem separado do mod e precisa do Iris com o Sodium. Com ele o fundo do mar fica bem mais escuro; se não conseguir ver os monstros, desligue o shader ou aumente o brilho.
+- **Shader:** recomendo o **BSL Shaders**. É opcional, vem separado do mod e precisa do Iris com o Sodium. Com ele o fundo do mar fica bem mais escuro; para ver os monstros de mais longe, abra as opções do shader, entre em **Water** e ponha **Water Fog Density** em 0.25.
 - **Som:** jogue com fone de ouvido. As falas do capitão são em português, com legenda em português e inglês.
 - **Com amigos:** o mod foi feito e testado para jogar sozinho, mas dá para chamar amigos. Ao criar o mundo, escolha em **Jogadores** quantas pessoas vão jogar (de 1 a 6): o baú do quarto vem com um equipamento e 32 carnes para cada uma. Todos precisam ter o mod.
 
@@ -114,6 +114,7 @@ Precisam de um mundo com comandos ligados. **Alguns contam partes da história**
 | `/talassofobia evento enguia` | A enguia das ruínas passa |
 | `/talassofobia evento agua_viva` | A água-viva gigante passa |
 | `/talassofobia evento pescador` | O peixe-pescador passa |
+| `/talassofobia cardume` | Um cardume aparece na sua frente (dentro da água) |
 | `/talassofobia evento caranguejo` | O caranguejo gigante passa |
 | `/talassofobia evento salto` | O Leviatã salta para fora da água |
 | `/talassofobia evento rosto` | O rosto aparece |
