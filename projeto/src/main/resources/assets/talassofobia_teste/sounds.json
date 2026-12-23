@@ -1,0 +1,258 @@
+{
+  "leviatan_chamado": {
+    "subtitle": "subtitles.leviatan_chamado",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:leviatan_chamado_1",
+        "stream": false
+      },
+      {
+        "name": "talassofobia_teste:leviatan_chamado_2",
+        "stream": false
+      },
+      {
+        "name": "talassofobia_teste:leviatan_chamado_3",
+        "stream": false
+      }
+    ]
+  },
+  "leviatan_rugido": {
+    "subtitle": "subtitles.leviatan_rugido",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:leviatan_rugido",
+        "stream": false
+      }
+    ]
+  },
+  "leviatan_emerge": {
+    "subtitle": "subtitles.leviatan_emerge",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:leviatan_emerge",
+        "stream": false
+      }
+    ]
+  },
+  "leviatan_queda": {
+    "subtitle": "subtitles.leviatan_queda",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:leviatan_queda",
+        "stream": false
+      }
+    ]
+  },
+  "leviatan_cauda": {
+    "subtitle": "subtitles.leviatan_cauda",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:leviatan_cauda",
+        "stream": false
+      }
+    ]
+  },
+  "espreita": {
+    "subtitle": "subtitles.espreita",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:espreita_1",
+        "stream": false
+      },
+      {
+        "name": "talassofobia_teste:espreita_2",
+        "stream": false
+      },
+      {
+        "name": "talassofobia_teste:espreita_3",
+        "stream": false
+      },
+      {
+        "name": "talassofobia_teste:espreita_4",
+        "stream": false
+      },
+      {
+        "name": "talassofobia_teste:espreita_5",
+        "stream": false
+      }
+    ]
+  },
+  "abismo_fundo": {
+    "sounds": [
+      {
+        "name": "talassofobia_teste:abismo_fundo",
+        "stream": false
+      }
+    ]
+  },
+  "agua_viva_vivo": {
+    "subtitle": "subtitles.agua_viva_vivo",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:agua_viva_vivo",
+        "stream": false
+      }
+    ]
+  },
+  "tubarao_vivo": {
+    "subtitle": "subtitles.tubarao_vivo",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:tubarao_vivo",
+        "stream": false
+      }
+    ]
+  },
+  "tubarao_ferido": {
+    "subtitle": "subtitles.tubarao_ferido",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:tubarao_ferido",
+        "stream": false
+      }
+    ]
+  },
+  "tubarao_morte": {
+    "subtitle": "subtitles.tubarao_morte",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:tubarao_morte",
+        "stream": false
+      }
+    ]
+  },
+  "lula_vivo": {
+    "subtitle": "subtitles.lula_vivo",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:lula_vivo",
+        "stream": false
+      }
+    ]
+  },
+  "lula_ferido": {
+    "subtitle": "subtitles.lula_ferido",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:lula_ferido",
+        "stream": false
+      }
+    ]
+  },
+  "lula_morte": {
+    "subtitle": "subtitles.lula_morte",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:lula_morte",
+        "stream": false
+      }
+    ]
+  },
+  "pescador_vivo": {
+    "subtitle": "subtitles.pescador_vivo",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:pescador_vivo",
+        "stream": false
+      }
+    ]
+  },
+  "pescador_ferido": {
+    "subtitle": "subtitles.pescador_ferido",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:pescador_ferido",
+        "stream": false
+      }
+    ]
+  },
+  "pescador_morte": {
+    "subtitle": "subtitles.pescador_morte",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:pescador_morte",
+        "stream": false
+      }
+    ]
+  },
+  "enguia_vivo": {
+    "subtitle": "subtitles.enguia_vivo",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:enguia_vivo",
+        "stream": false
+      }
+    ]
+  },
+  "enguia_ferido": {
+    "subtitle": "subtitles.enguia_ferido",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:enguia_ferido",
+        "stream": false
+      }
+    ]
+  },
+  "enguia_morte": {
+    "subtitle": "subtitles.enguia_morte",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:enguia_morte",
+        "stream": false
+      }
+    ]
+  },
+  "caranguejo_vivo": {
+    "subtitle": "subtitles.caranguejo_vivo",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:caranguejo_vivo",
+        "stream": false
+      }
+    ]
+  },
+  "caranguejo_ferido": {
+    "subtitle": "subtitles.caranguejo_ferido",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:caranguejo_ferido",
+        "stream": false
+      }
+    ]
+  },
+  "caranguejo_morte": {
+    "subtitle": "subtitles.caranguejo_morte",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:caranguejo_morte",
+        "stream": false
+      }
+    ]
+  },
+  "leviatan_aviso": {
+    "subtitle": "subtitles.leviatan_aviso",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:leviatan_aviso",
+        "stream": false
+      }
+    ]
+  },
+  "fala_atras_de_mim": {
+    "sounds": [
+      {
+        "name": "talassofobia_teste:fala_atras_de_mim",
+        "stream": false
+      }
+    ]
+  },
+  "rosto_presenca": {
+    "subtitle": "subtitles.rosto_presenca",
+    "sounds": [
+      {
+        "name": "talassofobia_teste:rosto_presenca",
+        "stream": false
+      }
+    ]
+  }
+}

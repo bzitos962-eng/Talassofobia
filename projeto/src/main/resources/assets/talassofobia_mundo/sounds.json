@@ -1,0 +1,113 @@
+{
+ "leviatan_canto": {
+  "subtitle": "som.talassofobia.leviatan_canto",
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:leviatan_canto",
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "radio_chamando": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_chamando"
+   }
+  ]
+ },
+ "motor_barco": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:motor_barco"
+   }
+  ]
+ },
+ "radio_01": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_01",
+    "stream": true
+   }
+  ]
+ },
+ "radio_02": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_02",
+    "stream": true
+   }
+  ]
+ },
+ "radio_03": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_03",
+    "stream": true
+   }
+  ]
+ },
+ "radio_04": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_04",
+    "stream": true
+   }
+  ]
+ },
+ "radio_05": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_05",
+    "stream": true
+   }
+  ]
+ },
+ "radio_06": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_06",
+    "stream": true
+   }
+  ]
+ },
+ "radio_07": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_07",
+    "stream": true
+   }
+  ]
+ },
+ "radio_08": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_08",
+    "stream": true
+   }
+  ]
+ },
+ "capitao_fim": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:capitao_fim",
+    "stream": true
+   }
+  ]
+ },
+ "radio_atende": {
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:radio_atende"
+   }
+  ]
+ },
+ "leviatan_nadando": {
+  "subtitle": "som.talassofobia.leviatan_canto",
+  "sounds": [
+   {
+    "name": "talassofobia_mundo:leviatan_nadando",
+    "stream": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,455 @@
+{
+  "mod_elements": [
+    {
+      "name": "AguaViva",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "agua_viva",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/talassofobiateste/entity/AguaVivaEntity.java",
+          "src/main/resources/assets/talassofobia_teste/models/item/agua_viva_spawn_egg.json",
+          "src/main/java/net/mcreator/talassofobiateste/client/renderer/AguaVivaRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "MontanhaSubmarina",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "montanha_submarina",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/talassofobia_teste/worldgen/structure/montanha_submarina.json",
+          "src/main/resources/data/talassofobia_teste/worldgen/structure_set/montanha_submarina.json",
+          "src/main/resources/data/talassofobia_teste/worldgen/template_pool/montanha_submarina.json"
+        ]
+      }
+    },
+    {
+      "name": "AgulhasDePedra",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "agulhas_de_pedra",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/talassofobia_teste/worldgen/structure_set/agulhas_de_pedra.json",
+          "src/main/resources/data/talassofobia_teste/worldgen/structure/agulhas_de_pedra.json",
+          "src/main/resources/data/talassofobia_teste/worldgen/template_pool/agulhas_de_pedra.json"
+        ]
+      }
+    },
+    {
+      "name": "ArcoDePedra",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "arco_de_pedra",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/talassofobia_teste/worldgen/template_pool/arco_de_pedra.json",
+          "src/main/resources/data/talassofobia_teste/worldgen/structure_set/arco_de_pedra.json",
+          "src/main/resources/data/talassofobia_teste/worldgen/structure/arco_de_pedra.json"
+        ]
+      }
+    },
+    {
+      "name": "PedrasSoltas",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "pedras_soltas",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/talassofobia_teste/worldgen/template_pool/pedras_soltas.json",
+          "src/main/resources/data/talassofobia_teste/worldgen/structure/pedras_soltas.json",
+          "src/main/resources/data/talassofobia_teste/worldgen/structure_set/pedras_soltas.json"
+        ]
+      }
+    },
+    {
+      "name": "LulaGigante",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lula_gigante",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/talassofobiateste/entity/LulaGiganteEntity.java",
+          "src/main/java/net/mcreator/talassofobiateste/client/renderer/LulaGiganteRenderer.java",
+          "src/main/resources/assets/talassofobia_teste/models/item/lula_gigante_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Leviatan",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "leviatan",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/talassofobiateste/client/renderer/LeviatanRenderer.java",
+          "src/main/java/net/mcreator/talassofobiateste/entity/LeviatanEntity.java",
+          "src/main/resources/assets/talassofobia_teste/models/item/leviatan_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Tubarao",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tubarao",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/talassofobiateste/client/renderer/TubaraoRenderer.java",
+          "src/main/resources/assets/talassofobia_teste/models/item/tubarao_spawn_egg.json",
+          "src/main/java/net/mcreator/talassofobiateste/entity/TubaraoEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Lula",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lula",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/talassofobia_teste/models/item/lula_spawn_egg.json",
+          "src/main/java/net/mcreator/talassofobiateste/client/renderer/LulaRenderer.java",
+          "src/main/java/net/mcreator/talassofobiateste/entity/LulaEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Pescador",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pescador",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/talassofobia_teste/models/item/pescador_spawn_egg.json",
+          "src/main/java/net/mcreator/talassofobiateste/client/renderer/PescadorRenderer.java",
+          "src/main/java/net/mcreator/talassofobiateste/entity/PescadorEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Enguia",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enguia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/talassofobiateste/client/renderer/EnguiaRenderer.java",
+          "src/main/resources/assets/talassofobia_teste/models/item/enguia_spawn_egg.json",
+          "src/main/java/net/mcreator/talassofobiateste/entity/EnguiaEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Caranguejo",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "caranguejo",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/talassofobia_teste/models/item/caranguejo_spawn_egg.json",
+          "src/main/java/net/mcreator/talassofobiateste/client/renderer/CaranguejoRenderer.java",
+          "src/main/java/net/mcreator/talassofobiateste/entity/CaranguejoEntity.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "leviatan_chamado",
+      "files": [
+        "leviatan_chamado_1",
+        "leviatan_chamado_2",
+        "leviatan_chamado_3"
+      ],
+      "category": "hostile",
+      "subtitle": "Algo enorme chama"
+    },
+    {
+      "name": "leviatan_rugido",
+      "files": [
+        "leviatan_rugido"
+      ],
+      "category": "hostile",
+      "subtitle": "Leviata ruge"
+    },
+    {
+      "name": "leviatan_emerge",
+      "files": [
+        "leviatan_emerge"
+      ],
+      "category": "hostile",
+      "subtitle": "Leviata sai da agua"
+    },
+    {
+      "name": "leviatan_queda",
+      "files": [
+        "leviatan_queda"
+      ],
+      "category": "hostile",
+      "subtitle": "Leviata cai na agua"
+    },
+    {
+      "name": "leviatan_cauda",
+      "files": [
+        "leviatan_cauda"
+      ],
+      "category": "hostile",
+      "subtitle": "Cauda bate na agua"
+    },
+    {
+      "name": "espreita",
+      "files": [
+        "espreita_1",
+        "espreita_2",
+        "espreita_3",
+        "espreita_4",
+        "espreita_5"
+      ],
+      "category": "ambient",
+      "subtitle": "Algo se move no fundo"
+    },
+    {
+      "name": "abismo_fundo",
+      "files": [
+        "abismo_fundo"
+      ],
+      "category": "ambient",
+      "subtitle": ""
+    },
+    {
+      "name": "agua_viva_vivo",
+      "files": [
+        "agua_viva_vivo"
+      ],
+      "category": "neutral",
+      "subtitle": "Agua-viva pulsa"
+    },
+    {
+      "name": "tubarao_vivo",
+      "files": [
+        "tubarao_vivo"
+      ],
+      "category": "hostile",
+      "subtitle": "Tubarao por perto"
+    },
+    {
+      "name": "tubarao_ferido",
+      "files": [
+        "tubarao_ferido"
+      ],
+      "category": "hostile",
+      "subtitle": "Tubarao ferido"
+    },
+    {
+      "name": "tubarao_morte",
+      "files": [
+        "tubarao_morte"
+      ],
+      "category": "hostile",
+      "subtitle": "Tubarao morre"
+    },
+    {
+      "name": "lula_vivo",
+      "files": [
+        "lula_vivo"
+      ],
+      "category": "hostile",
+      "subtitle": "Lula por perto"
+    },
+    {
+      "name": "lula_ferido",
+      "files": [
+        "lula_ferido"
+      ],
+      "category": "hostile",
+      "subtitle": "Lula ferido"
+    },
+    {
+      "name": "lula_morte",
+      "files": [
+        "lula_morte"
+      ],
+      "category": "hostile",
+      "subtitle": "Lula morre"
+    },
+    {
+      "name": "pescador_vivo",
+      "files": [
+        "pescador_vivo"
+      ],
+      "category": "hostile",
+      "subtitle": "Peixe-pescador por perto"
+    },
+    {
+      "name": "pescador_ferido",
+      "files": [
+        "pescador_ferido"
+      ],
+      "category": "hostile",
+      "subtitle": "Peixe-pescador ferido"
+    },
+    {
+      "name": "pescador_morte",
+      "files": [
+        "pescador_morte"
+      ],
+      "category": "hostile",
+      "subtitle": "Peixe-pescador morre"
+    },
+    {
+      "name": "enguia_vivo",
+      "files": [
+        "enguia_vivo"
+      ],
+      "category": "hostile",
+      "subtitle": "Enguia por perto"
+    },
+    {
+      "name": "enguia_ferido",
+      "files": [
+        "enguia_ferido"
+      ],
+      "category": "hostile",
+      "subtitle": "Enguia ferido"
+    },
+    {
+      "name": "enguia_morte",
+      "files": [
+        "enguia_morte"
+      ],
+      "category": "hostile",
+      "subtitle": "Enguia morre"
+    },
+    {
+      "name": "caranguejo_vivo",
+      "files": [
+        "caranguejo_vivo"
+      ],
+      "category": "hostile",
+      "subtitle": "Caranguejo por perto"
+    },
+    {
+      "name": "caranguejo_ferido",
+      "files": [
+        "caranguejo_ferido"
+      ],
+      "category": "hostile",
+      "subtitle": "Caranguejo ferido"
+    },
+    {
+      "name": "caranguejo_morte",
+      "files": [
+        "caranguejo_morte"
+      ],
+      "category": "hostile",
+      "subtitle": "Caranguejo morre"
+    },
+    {
+      "name": "leviatan_aviso",
+      "files": [
+        "leviatan_aviso"
+      ],
+      "category": "hostile",
+      "subtitle": "Algo enorme sobe"
+    },
+    {
+      "name": "fala_atras_de_mim",
+      "files": [
+        "fala_atras_de_mim"
+      ],
+      "category": "voice",
+      "subtitle": ""
+    },
+    {
+      "name": "rosto_presenca",
+      "files": [
+        "rosto_presenca"
+      ],
+      "category": "ambient",
+      "subtitle": "Algo olha para voce"
+    }
+  ],
+  "tag_elements": {
+    "ENTITIES:minecraft:aquatic": [
+      "~Caranguejo@CUSTOM:Caranguejo",
+      "~Enguia@CUSTOM:Enguia",
+      "~Pescador@CUSTOM:Pescador",
+      "~Lula@CUSTOM:Lula",
+      "~Tubarao@CUSTOM:Tubarao",
+      "~Leviatan@CUSTOM:Leviatan",
+      "~LulaGigante@CUSTOM:LulaGigante",
+      "~AguaViva@CUSTOM:AguaViva"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "entity.talassofobia_teste.agua_viva": "Agua-viva gigante",
+      "item.talassofobia_teste.agua_viva_spawn_egg": "Agua-viva gigante Spawn Egg",
+      "item.talassofobia_teste.lula_gigante_spawn_egg": "Lula gigante Spawn Egg",
+      "entity.talassofobia_teste.lula_gigante": "Lula gigante",
+      "entity.talassofobia_teste.leviatan": "Leviata",
+      "item.talassofobia_teste.leviatan_spawn_egg": "Leviata Spawn Egg",
+      "item.talassofobia_teste.tubarao_spawn_egg": "Tubarao palido Spawn Egg",
+      "entity.talassofobia_teste.tubarao": "Tubarao palido",
+      "entity.talassofobia_teste.lula": "Lula colossal",
+      "item.talassofobia_teste.lula_spawn_egg": "Lula colossal Spawn Egg",
+      "item.talassofobia_teste.pescador_spawn_egg": "Peixe-pescador Spawn Egg",
+      "entity.talassofobia_teste.pescador": "Peixe-pescador",
+      "entity.talassofobia_teste.enguia": "Enguia das ruinas",
+      "item.talassofobia_teste.enguia_spawn_egg": "Enguia das ruinas Spawn Egg",
+      "item.talassofobia_teste.caranguejo_spawn_egg": "Caranguejo-aranha Spawn Egg",
+      "entity.talassofobia_teste.caranguejo": "Caranguejo-aranha"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/talassofobiateste/init/TalassofobiaTesteModEntities.java",
+      "src/main/java/net/mcreator/talassofobiateste/init/TalassofobiaTesteModEntityRenderers.java",
+      "src/main/java/net/mcreator/talassofobiateste/init/TalassofobiaTesteModItems.java",
+      "src/main/java/net/mcreator/talassofobiateste/TalassofobiaTesteMod.java",
+      "src/main/java/net/mcreator/talassofobiateste/init/TalassofobiaTesteModSounds.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/assets/talassofobia_teste/sounds.json",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/talassofobiateste/init/TalassofobiaTesteModModels.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "talassofobia_teste",
+    "modName": "Talassofobia Teste",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.talassofobiateste"
+  },
+  "mcreatorVersion": 202600351715
+}

@@ -1,0 +1,24 @@
+{
+  "_fv": 92,
+  "_type": "structure",
+  "definition": {
+    "structure": "rocha_agulhas",
+    "projection": "rigid",
+    "ignoredBlocks": [],
+    "spacing": 18,
+    "separation": 10,
+    "restrictionBiomes": [
+      "#talassofobia_teste:mar"
+    ],
+    "terrainAdaptation": "none",
+    "generationStep": "SURFACE_STRUCTURES",
+    "surfaceDetectionType": "OCEAN_FLOOR_WG",
+    "useStartHeight": false,
+    "startHeightProviderType": "UNIFORM",
+    "startHeightMin": 0,
+    "startHeightMax": 128,
+    "size": 1,
+    "maxDistanceFromCenter": 64,
+    "jigsawPools": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "talassofobia_teste:montanha_submarina",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 14,
+    "separation": 8,
+    "salt": 2128224807
+  }
+}

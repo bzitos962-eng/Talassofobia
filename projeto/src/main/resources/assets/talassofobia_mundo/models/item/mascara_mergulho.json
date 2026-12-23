@@ -1,0 +1,25 @@
+{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "talassofobia_mundo:item/mascara_mergulho"
+                 },
+    "display":  {
+                    "head":  {
+                                 "rotation":  [
+                                                  0,
+                                                  0,
+                                                  0
+                                              ],
+                                 "translation":  [
+                                                     0,
+                                                     0,
+                                                     0
+                                                 ],
+                                 "scale":  [
+                                               0,
+                                               0,
+                                               0
+                                           ]
+                             }
+                }
+}

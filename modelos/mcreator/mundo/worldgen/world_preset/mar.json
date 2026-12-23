@@ -1,0 +1,2 @@
+{"dimensions": {"minecraft:overworld": {"type": "talassofobia_teste:mar", "generator": {"type": "minecraft:noise", "settings": "talassofobia_teste:mar",
+  "biome_source": {"type": "minecraft:fixed", "biome": "talassofobia_teste:mar_profundo"}}}}}

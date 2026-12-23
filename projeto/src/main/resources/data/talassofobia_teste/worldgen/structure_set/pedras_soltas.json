@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "talassofobia_teste:pedras_soltas",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 6,
+    "separation": 3,
+    "salt": 710070011
+  }
+}

@@ -1,0 +1,1 @@
+{"required":true,"package":"net.mcreator.talassofobiateste.mixin","compatibilityLevel":"JAVA_21","client":["OssosMemorizadosMixin"],"injectors":{"defaultRequire":1}}

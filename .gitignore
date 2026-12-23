@@ -1,0 +1,6 @@
+build/
+run/
+.gradle/
+.mcreator/
+__pycache__/
+*.pyc
